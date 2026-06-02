@@ -1,0 +1,16 @@
+[
+  {
+    "id": "5nocmywl0",
+    "isAdmin": true,
+    "createdAt": "2026-06-01T14:20:17.343Z",
+    "username": "lohith",
+    "password": "$2a$10$s1M05j0km3Xxdgp/LErvQ.PMStWX6sa.BPoV0GpIvpICeH3Hjr9s."
+  },
+  {
+    "id": "xwklbb3rk",
+    "isAdmin": false,
+    "createdAt": "2026-06-01T14:40:20.205Z",
+    "username": "devuser2",
+    "password": "$2a$10$SbXD1rpud6bpkX2g1TKD.OOD1yxoMkjgAsShXarWeqzrpFONdtNBa"
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "w5vp9t3jx",
+    "userId": "5nocmywl0",
+    "action": "register",
+    "details": {
+      "username": "lohith"
+    },
+    "timestamp": "2026-06-01T14:20:17.361Z"
+  },
+  {
+    "id": "ioxhmhw7x",
+    "userId": "5nocmywl0",
+    "action": "room_created",
+    "details": {
+      "roomId": "u0yeojgm2",
+      "roomName": "darshan'"
+    },
+    "timestamp": "2026-06-01T14:21:01.805Z"
+  },
+  {
+    "id": "nqf3lqxow",
+    "userId": "xwklbb3rk",
+    "action": "register",
+    "details": {
+      "username": "devuser2"
+    },
+    "timestamp": "2026-06-01T14:40:20.209Z"
+  },
+  {
+    "id": "rnyu5nsnd",
+    "userId": "5nocmywl0",
+    "action": "login",
+    "details": {
+      "username": "lohith"
+    },
+    "timestamp": "2026-06-01T14:41:12.445Z"
+  },
+  {
+    "id": "uml0uoxt6",
+    "userId": "5nocmywl0",
+    "action": "chat_sent",
+    "details": {
+      "roomId": "u0yeojgm2",
+      "pdfIncluded": false,
+      "userMessageLength": 2,
+      "aiResponseLength": 674
+    },
+    "timestamp": "2026-06-01T14:41:22.402Z"
+  },
+  {
+    "id": "eylm5w547",
+    "userId": "5nocmywl0",
+    "action": "login",
+    "details": {
+      "username": "lohith"
+    },
+    "timestamp": "2026-06-01T14:41:44.828Z"
+  },
+  {
+    "id": "ktoww6gj3",
+    "userId": "5nocmywl0",
+    "action": "chat_sent",
+    "details": {
+      "roomId": "u0yeojgm2",
+      "pdfIncluded": false,
+      "userMessageLength": 779,
+      "aiResponseLength": 826
+    },
+    "timestamp": "2026-06-01T14:42:51.721Z"
+  },
+  {
+    "id": "v671spgn7",
+    "userId": "5nocmywl0",
+    "action": "chat_sent",
+    "details": {
+      "roomId": "u0yeojgm2",
+      "pdfIncluded": false,
+      "userMessageLength": 28,
+      "aiResponseLength": 826
+    },
+    "timestamp": "2026-06-01T14:47:01.855Z"
+  },
+  {
+    "id": "0sdu45d77",
+    "userId": "5nocmywl0",
+    "action": "room_created",
+    "details": {
+      "roomId": "ywqqc8jv8",
+      "roomName": "gh"
+    },
+    "timestamp": "2026-06-01T14:47:15.519Z"
+  },
+  {
+    "id": "z9a0uud2u",
+    "userId": "5nocmywl0",
+    "action": "chat_sent",
+    "details": {
+      "roomId": "ywqqc8jv8",
+      "pdfIncluded": false,
+      "userMessageLength": 602,
+      "aiResponseLength": 674
+    },
+    "timestamp": "2026-06-01T14:48:01.145Z"
+  },
+  {
+    "id": "7bbgwfvcf",
+    "userId": "5nocmywl0",
+    "action": "chat_sent",
+    "details": {
+      "roomId": "ywqqc8jv8",
+      "pdfIncluded": false,
+      "userMessageLength": 602,
+      "aiResponseLength": 674
+    },
+    "timestamp": "2026-06-01T14:50:26.129Z"
+  },
+  {
+    "id": "nhn9j7wxl",
+    "userId": "5nocmywl0",
+    "action": "chat_sent",
+    "details": {
+      "roomId": "ywqqc8jv8",
+      "pdfIncluded": false,
+      "userMessageLength": 602,
+      "aiResponseLength": 2143
+    },
+    "timestamp": "2026-06-01T15:07:07.741Z"
+  },
+  {
+    "id": "1p9jqhhig",
+    "userId": "5nocmywl0",
+    "action": "chat_sent",
+    "details": {
+      "roomId": "ywqqc8jv8",
+      "pdfIncluded": false,
+      "userMessageLength": 30,
+      "aiResponseLength": 2196
+    },
+    "timestamp": "2026-06-01T15:07:34.755Z"
+  }
+]

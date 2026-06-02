@@ -1,0 +1,164 @@
+[
+  {
+    "id": "p32zpdd9u",
+    "createdAt": "2026-06-01T14:21:06.625Z",
+    "roomId": "u0yeojgm2",
+    "userId": "5nocmywl0",
+    "role": "user",
+    "content": "Analyze my electricity usage",
+    "pdfId": null
+  },
+  {
+    "id": "i7k6gu9gr",
+    "createdAt": "2026-06-01T14:21:07.926Z",
+    "roomId": "u0yeojgm2",
+    "userId": "5nocmywl0",
+    "role": "user",
+    "content": "Analyze my electricity usage",
+    "pdfId": null
+  },
+  {
+    "id": "c9bxwuxsg",
+    "createdAt": "2026-06-01T14:21:26.858Z",
+    "roomId": "u0yeojgm2",
+    "userId": "5nocmywl0",
+    "role": "user",
+    "content": "Tips for composting at home",
+    "pdfId": null
+  },
+  {
+    "id": "0sqnd3ev8",
+    "createdAt": "2026-06-01T14:21:28.044Z",
+    "roomId": "u0yeojgm2",
+    "userId": "5nocmywl0",
+    "role": "user",
+    "content": "Tips for composting at home",
+    "pdfId": null
+  },
+  {
+    "id": "jw5wev59s",
+    "createdAt": "2026-06-01T14:41:20.923Z",
+    "roomId": "u0yeojgm2",
+    "userId": "5nocmywl0",
+    "role": "user",
+    "content": "hi",
+    "pdfId": null
+  },
+  {
+    "id": "tnhup4wft",
+    "createdAt": "2026-06-01T14:41:22.396Z",
+    "roomId": "u0yeojgm2",
+    "userId": "5nocmywl0",
+    "role": "assistant",
+    "content": "✨ **Hello! Welcome to EcoPastel AI.**\n\nI am your conversational sustainability coach running in **Offline Demo Mode** (since no live `GROQ_API_KEY` is configured in the backend environment).\n\n### How would you like to start?\n* 📊 **Calculate my footprint** (Type *\"Calculate my carbon footprint\"* to see emissions comparison tables).\n* 📄 **Audit a Utility Bill** (Click the paperclip in the sidebar to upload a sample bill PDF and see text analysis).\n* 💡 **Get home eco tips** (Type *\"Give me composting tips\"* for household sustainability guidelines).\n* 🖥️ **Check the Auditor Dashboard** (Click **Dashboard** in the sidebar footer to view system logs and active users).",
+    "pdfId": null
+  },
+  {
+    "id": "f73nhl4bt",
+    "createdAt": "2026-06-01T14:42:50.156Z",
+    "roomId": "u0yeojgm2",
+    "userId": "5nocmywl0",
+    "role": "user",
+    "content": "--------------------------------------------------\n        ELECTRICITY BILL - SAMPLE DATA\n--------------------------------------------------\nCustomer Name: John Doe\nAccount Number: 123456789\nBilling Period: May 01, 2026 – May 31, 2026\nDue Date: June 15, 2026\n\nMeter Number: MTR-987654\nPrevious Reading: 12,450 kWh\nCurrent Reading: 12,870 kWh\nUnits Consumed: 420 kWh\n\nCharges:\n  Energy Charge (₹6.50 per kWh): ₹2,730.00\n  Fixed Charge: ₹150.00\n  Fuel Adjustment: ₹85.00\n  Taxes: ₹120.00\n\n--------------------------------------------------\nTotal Amount Due: ₹3,085.00\n--------------------------------------------------\nPayment Options:\n  - Online: www.samplepower.com/pay\n  - Phone: 1800-000-111\n  - In Person: Sample Power Office\n--------------------------------------------------",
+    "pdfId": null
+  },
+  {
+    "id": "9zygwwm85",
+    "createdAt": "2026-06-01T14:42:51.711Z",
+    "roomId": "u0yeojgm2",
+    "userId": "5nocmywl0",
+    "role": "assistant",
+    "content": "### ⚡ Carbon Footprint Estimation Formula\n\nCarbon emissions are calculated by multiplying your activity consumption by its associated **Emissions Factor (EF)**:\n\n$$\\text{Carbon Footprint (kg } CO_2\\text{)} = \\text{Consumption} \\times \\text{Emissions Factor}$$\n\nHere is a quick calculation breakdown for common activities:\n\n| Activity | Average Consumption | Emissions Factor | Total CO2 Output |\n| :--- | :--- | :--- | :--- |\n| **Grid Electricity** | 500 kWh | 0.39 kg CO2 / kWh | **195.0 kg CO2** |\n| **Gasoline Car Drive** | 100 miles | 0.404 kg CO2 / mile | **40.4 kg CO2** |\n| **LPG Cylinder** | 1 Cylinder (14.2 kg) | 2.98 kg CO2 / kg | **42.3 kg CO2** |\n\n### 🌿 Offset Strategy:\nTo completely neutralize **277.7 kg of CO2** (the sum of the activities above), you would need to grow **13 mature trees** for one full year.",
+    "pdfId": null
+  },
+  {
+    "id": "21n47udic",
+    "createdAt": "2026-06-01T14:47:00.917Z",
+    "roomId": "u0yeojgm2",
+    "userId": "5nocmywl0",
+    "role": "user",
+    "content": "Analyze my electricity usage",
+    "pdfId": null
+  },
+  {
+    "id": "qf3ecsdyw",
+    "createdAt": "2026-06-01T14:47:01.845Z",
+    "roomId": "u0yeojgm2",
+    "userId": "5nocmywl0",
+    "role": "assistant",
+    "content": "### ⚡ Carbon Footprint Estimation Formula\n\nCarbon emissions are calculated by multiplying your activity consumption by its associated **Emissions Factor (EF)**:\n\n$$\\text{Carbon Footprint (kg } CO_2\\text{)} = \\text{Consumption} \\times \\text{Emissions Factor}$$\n\nHere is a quick calculation breakdown for common activities:\n\n| Activity | Average Consumption | Emissions Factor | Total CO2 Output |\n| :--- | :--- | :--- | :--- |\n| **Grid Electricity** | 500 kWh | 0.39 kg CO2 / kWh | **195.0 kg CO2** |\n| **Gasoline Car Drive** | 100 miles | 0.404 kg CO2 / mile | **40.4 kg CO2** |\n| **LPG Cylinder** | 1 Cylinder (14.2 kg) | 2.98 kg CO2 / kg | **42.3 kg CO2** |\n\n### 🌿 Offset Strategy:\nTo completely neutralize **277.7 kg of CO2** (the sum of the activities above), you would need to grow **13 mature trees** for one full year.",
+    "pdfId": null
+  },
+  {
+    "id": "vqaiqqsn7",
+    "createdAt": "2026-06-01T14:48:00.180Z",
+    "roomId": "ywqqc8jv8",
+    "userId": "5nocmywl0",
+    "role": "user",
+    "content": "--------------------------------------------------\n        WATER SUPPLY BILL - SAMPLE DATA\n--------------------------------------------------\nCustomer Name: Priya Sharma\nAccount Number: WTR-2026-009\nBilling Period: May 01 – May 31, 2026\nDue Date: June 12, 2026\n\nMeter Number: 44567\nPrevious Reading: 8,120 KL\nCurrent Reading: 8,245 KL\nUnits Consumed: 125 KL\n\nCharges:\n  Water Usage (₹15 per KL): ₹1,875.00\n  Service Charge: ₹200.00\n  Sewerage Fee: ₹150.00\n  Taxes: ₹95.00\n\n--------------------------------------------------\nTotal Amount Due: ₹2,320.00\n--------------------------------------------------",
+    "pdfId": null
+  },
+  {
+    "id": "9i88ctvs0",
+    "createdAt": "2026-06-01T14:48:01.137Z",
+    "roomId": "ywqqc8jv8",
+    "userId": "5nocmywl0",
+    "role": "assistant",
+    "content": "✨ **Hello! Welcome to EcoPastel AI.**\n\nI am your conversational sustainability coach running in **Offline Demo Mode** (since no live `GROQ_API_KEY` is configured in the backend environment).\n\n### How would you like to start?\n* 📊 **Calculate my footprint** (Type *\"Calculate my carbon footprint\"* to see emissions comparison tables).\n* 📄 **Audit a Utility Bill** (Click the paperclip in the sidebar to upload a sample bill PDF and see text analysis).\n* 💡 **Get home eco tips** (Type *\"Give me composting tips\"* for household sustainability guidelines).\n* 🖥️ **Check the Auditor Dashboard** (Click **Dashboard** in the sidebar footer to view system logs and active users).",
+    "pdfId": null
+  },
+  {
+    "id": "1q1x1okmj",
+    "createdAt": "2026-06-01T14:50:25.122Z",
+    "roomId": "ywqqc8jv8",
+    "userId": "5nocmywl0",
+    "role": "user",
+    "content": "--------------------------------------------------\n        WATER SUPPLY BILL - SAMPLE DATA\n--------------------------------------------------\nCustomer Name: Priya Sharma\nAccount Number: WTR-2026-009\nBilling Period: May 01 – May 31, 2026\nDue Date: June 12, 2026\n\nMeter Number: 44567\nPrevious Reading: 8,120 KL\nCurrent Reading: 8,245 KL\nUnits Consumed: 125 KL\n\nCharges:\n  Water Usage (₹15 per KL): ₹1,875.00\n  Service Charge: ₹200.00\n  Sewerage Fee: ₹150.00\n  Taxes: ₹95.00\n\n--------------------------------------------------\nTotal Amount Due: ₹2,320.00\n--------------------------------------------------",
+    "pdfId": null
+  },
+  {
+    "id": "237ayyggf",
+    "createdAt": "2026-06-01T14:50:26.122Z",
+    "roomId": "ywqqc8jv8",
+    "userId": "5nocmywl0",
+    "role": "assistant",
+    "content": "✨ **Hello! Welcome to EcoPastel AI.**\n\nI am your conversational sustainability coach running in **Offline Demo Mode** (since no live `GROQ_API_KEY` is configured in the backend environment).\n\n### How would you like to start?\n* 📊 **Calculate my footprint** (Type *\"Calculate my carbon footprint\"* to see emissions comparison tables).\n* 📄 **Audit a Utility Bill** (Click the paperclip in the sidebar to upload a sample bill PDF and see text analysis).\n* 💡 **Get home eco tips** (Type *\"Give me composting tips\"* for household sustainability guidelines).\n* 🖥️ **Check the Auditor Dashboard** (Click **Dashboard** in the sidebar footer to view system logs and active users).",
+    "pdfId": null
+  },
+  {
+    "id": "dgm2n24tw",
+    "createdAt": "2026-06-01T15:07:04.978Z",
+    "roomId": "ywqqc8jv8",
+    "userId": "5nocmywl0",
+    "role": "user",
+    "content": "--------------------------------------------------\n        WATER SUPPLY BILL - SAMPLE DATA\n--------------------------------------------------\nCustomer Name: Priya Sharma\nAccount Number: WTR-2026-009\nBilling Period: May 01 – May 31, 2026\nDue Date: June 12, 2026\n\nMeter Number: 44567\nPrevious Reading: 8,120 KL\nCurrent Reading: 8,245 KL\nUnits Consumed: 125 KL\n\nCharges:\n  Water Usage (₹15 per KL): ₹1,875.00\n  Service Charge: ₹200.00\n  Sewerage Fee: ₹150.00\n  Taxes: ₹95.00\n\n--------------------------------------------------\nTotal Amount Due: ₹2,320.00\n--------------------------------------------------",
+    "pdfId": null
+  },
+  {
+    "id": "v08ksqx1h",
+    "createdAt": "2026-06-01T15:07:07.737Z",
+    "roomId": "ywqqc8jv8",
+    "userId": "5nocmywl0",
+    "role": "assistant",
+    "content": "### Water Supply Bill Analysis\n\n**Customer Information:**\n* Customer Name: Priya Sharma\n* Account Number: WTR-2026-009\n* Meter Number: 44567\n\n**Billing Period:**\n* Start Date: May 01, 2026\n* End Date: May 31, 2026\n* Due Date: June 12, 2026\n\n**Water Consumption:**\n* Previous Reading: 8,120 KL\n* Current Reading: 8,245 KL\n* Units Consumed: 125 KL\n\n**Charges:**\n* Water Usage: ₹1,875.00 (₹15 per KL)\n* Service Charge: ₹200.00\n* Sewerage Fee: ₹150.00\n* Taxes: ₹95.00\n* **Total Amount Due:** ₹2,320.00\n\n### Sustainability Tips\n\nTo reduce your water consumption and lower your bill, consider the following:\n* **Fix Leaks:** A single dripping faucet can waste up to 20 gallons of water per day.\n* **Take Shorter Showers:** Take 5-minute showers instead of 10-minute showers to save up to 20 gallons of water per day.\n* **Install Low-Flow Fixtures:** Install low-flow showerheads, faucets, and toilets to reduce water consumption.\n* **Use a Water Meter:** Monitor your water usage regularly to detect leaks and identify areas for improvement.\n\n### Carbon Footprint Calculation\n\nThe carbon footprint of water consumption is often overlooked. However, treating and pumping water requires energy, which contributes to greenhouse gas emissions. The carbon footprint of water consumption can be estimated as follows:\n| Water Consumption (KL) | Carbon Footprint (kg CO2e) |\n| --- | --- |\n| 100 | 0.15 |\n| 125 | 0.19 |\n| 150 | 0.23 |\n\nBased on your water consumption of 125 KL, your estimated carbon footprint is approximately **0.19 kg CO2e**.\n\n### Recommendations\n\nTo reduce your carbon footprint and water consumption, consider the following:\n* **Conduct a Water Audit:** Identify areas of water waste and implement measures to reduce consumption.\n* **Install Water-Efficient Appliances:** Replace old appliances with water-efficient ones to reduce water consumption.\n* **Use Rainwater Harvesting:** Collect and store rainwater for non-potable purposes, such as flushing toilets or watering plants.\n* **Support Water Conservation Efforts:** Participate in local water conservation initiatives and advocate for water-efficient practices in your community.",
+    "pdfId": null
+  },
+  {
+    "id": "3w625w31n",
+    "createdAt": "2026-06-01T15:07:31.975Z",
+    "roomId": "ywqqc8jv8",
+    "userId": "5nocmywl0",
+    "role": "user",
+    "content": "how much  i need to plant tree",
+    "pdfId": null
+  },
+  {
+    "id": "zqg5w2usp",
+    "createdAt": "2026-06-01T15:07:34.751Z",
+    "roomId": "ywqqc8jv8",
+    "userId": "5nocmywl0",
+    "role": "assistant",
+    "content": "### Tree Planting to Offset Carbon Footprint\n\nTo offset your carbon footprint from water consumption, you can plant trees. The number of trees needed to offset your carbon footprint depends on several factors, including:\n\n* **Carbon footprint:** Your estimated carbon footprint from water consumption is 0.19 kg CO2e.\n* **Tree species:** Different tree species absorb carbon dioxide at varying rates.\n* **Tree growth rate:** The growth rate of trees affects their carbon sequestration potential.\n\nAssuming an average tree absorbs around 48 pounds (21.8 kg) of CO2 per year, we can estimate the number of trees needed to offset your carbon footprint.\n\n**Calculation:**\n\n* Carbon footprint (kg CO2e): 0.19 kg\n* Tree absorption rate (kg CO2 per year): 21.8 kg\n* Number of trees needed: 0.19 kg / 21.8 kg per tree ≈ **0.0087 trees per year**\n\nTo offset your carbon footprint from water consumption, you would need to plant approximately **1 tree every 115 years**.\n\nHowever, this calculation is simplified and doesn't take into account various factors that affect tree growth and carbon sequestration. To make a more significant impact, consider planting multiple trees or supporting reforestation efforts.\n\n### Recommended Tree Planting\n\n* **Plant 1-2 trees per year:** This will help offset your carbon footprint and contribute to a more sustainable environment.\n* **Choose native tree species:** Planting native tree species helps maintain biodiversity and supports local ecosystems.\n* **Support reforestation efforts:** Consider supporting organizations that plant trees and promote reforestation in your area or globally.\n\nRemember, tree planting is just one aspect of reducing your carbon footprint. Continue to explore ways to reduce your water consumption and adopt sustainable practices in your daily life.\n\n### Carbon Sequestration Grid\n\n| Tree Species | Carbon Sequestration Rate (kg CO2 per year) |\n| --- | --- |\n| Oak | 25.5 kg |\n| Maple | 20.5 kg |\n| Pine | 18.2 kg |\n| Average | 21.8 kg |\n\nThis grid provides a rough estimate of the carbon sequestration rates for different tree species. Keep in mind that actual rates may vary depending on factors like climate, soil, and tree health.",
+    "pdfId": null
+  }
+]
